@@ -1,0 +1,36 @@
+{
+  "name": "yht-bilet-mcp",
+  "version": "1.0.1",
+  "description": "MCP server for searching Turkish train (YHT) tickets via TCDD API",
+  "type": "module",
+  "bin": {
+    "yht-bilet-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && cp src/stations.json build/stations.json && cp .env build/.env",
+    "start": "node build/index.js",
+    "dev": "tsx src/index.ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "train",
+    "yht",
+    "ticket",
+    "tcdd",
+    "turkey"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "dotenv": "^16.4.5",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "tsx": "^4.19.2"
+  }
+}
+

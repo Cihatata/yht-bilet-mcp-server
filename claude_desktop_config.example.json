@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "yht-bilet": {
+      "command": "node",
+      "args": [
+        "/Users/cihatata/Desktop/development/yht-bilet-mcp/build/index.js"
+      ]
+    }
+  }
+}
+
